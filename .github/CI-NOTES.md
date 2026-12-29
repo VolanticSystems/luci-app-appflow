@@ -28,11 +28,11 @@ busybox dialect; the ucode daemon compiles; the LuCI view JS passes ESLint; all
 JSON parses.
 
 **Not covered, and not coverable here:** anything requiring the daemon to run
-against a live netifyd, and anything requiring real network hardware. The two
-known gaps of that kind (NAT dual-capture attribution and a live WAN failover
-under load) are documented in `docs/DESIGN.md` section 8 and in the README. A
-green CI run says the package builds and its sources are well formed. It does
-not say the DPI attribution is correct on your network.
+against a live netifyd, and anything requiring real network hardware. The one
+known gap of that kind (late re-point stranding) is documented in
+`docs/DESIGN.md` section 8. A green CI run says the package builds and its
+sources are well formed. It does not say the DPI attribution is correct on your
+network.
 
 ## History worth keeping
 
