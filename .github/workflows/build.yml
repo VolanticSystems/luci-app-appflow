@@ -32,10 +32,10 @@ jobs:
         include:
           # Device under test — docs/DESIGN.md §2: Linksys EA8500, OpenWrt 25.12.5.
           - arch: arm_cortex-a15_neon-vfpv4
-            owrt: 25.12.5
+            owrt: 25.12.7
           # Maintainer's production target class (aarch64, e.g. ipq807x/filogic boxes).
           - arch: aarch64_cortex-a53
-            owrt: 25.12.5
+            owrt: 25.12.7
 
     steps:
       - name: Check out repository
